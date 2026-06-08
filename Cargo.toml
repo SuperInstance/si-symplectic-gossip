@@ -1,0 +1,6 @@
+[package]
+name = "si-symplectic-gossip"
+version = "0.1.0"
+edition = "2021"
+description = "Symplectic integrators meet gossip protocols — structure-preserving consensus on agent fleets"
+license = "MIT"
